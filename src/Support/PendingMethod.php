@@ -13,8 +13,8 @@ class PendingMethod
 {
     use Annotatable;
     use Attributable;
-    use Writable;
     use InteractsWithSystem;
+    use Writable;
 
     /**
      * The signature of the method.

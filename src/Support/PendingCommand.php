@@ -5,10 +5,8 @@ declare(strict_types=1);
 namespace Honed\Scaffold\Support;
 
 use Honed\Core\Concerns\HasName;
-use Honed\Scaffold\Support\Utility\Writer;
 use Illuminate\Console\Command;
 use Illuminate\Console\GeneratorCommand;
-use ReflectionClass;
 use ReflectionMethod;
 
 class PendingCommand
@@ -17,8 +15,8 @@ class PendingCommand
 
     /**
      * The command to be run.
-     * 
-     * @var \Illuminate\Console\Command
+     *
+     * @var Command
      */
     protected $command;
 

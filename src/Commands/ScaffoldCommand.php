@@ -8,10 +8,7 @@ use Honed\Scaffold\Support\ScaffoldContext;
 use Illuminate\Console\Command;
 use Illuminate\Console\GeneratorCommand;
 use Illuminate\Contracts\Console\PromptsForMissingInput;
-use Illuminate\Support\Collection;
-use Illuminate\Support\Str;
 use Symfony\Component\Console\Attribute\AsCommand;
-use Symfony\Component\Console\Input\InputArgument;
 use Symfony\Component\Console\Input\InputOption;
 
 #[AsCommand(name: 'honed:scaffold')]
@@ -143,7 +140,7 @@ class ScaffoldCommand extends GeneratorCommand implements PromptsForMissingInput
         }
 
         $name = $this->qualifyClass($this->getNameInput());
-                
+
         if ((! $this->hasOption('force') ||
              ! $this->option('force')) &&
              $this->alreadyExists($this->getNameInput())) {
@@ -175,7 +172,6 @@ class ScaffoldCommand extends GeneratorCommand implements PromptsForMissingInput
     {
         return $this->resolveStubPath('/stubs/honed.model.stub');
     }
-    
 
     /**
      * Get the console command options.

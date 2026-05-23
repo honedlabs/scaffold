@@ -96,10 +96,7 @@ class ScaffoldContext implements ScaffoldContextContract
     /**
      * Implement the interfaces.
      */
-    protected function implementInterfaces(): void
-    {
-        
-    }
+    protected function implementInterfaces(): void {}
 
     /**
      * Use the traits.

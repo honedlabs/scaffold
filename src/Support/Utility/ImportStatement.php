@@ -8,14 +8,14 @@ class ImportStatement
 {
     /**
      * The import to be written.
-     * 
+     *
      * @var string
      */
     protected $import;
 
     /**
      * Set the import.
-     * 
+     *
      * @return $this
      */
     public function import(string $import): static

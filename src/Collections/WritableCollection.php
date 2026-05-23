@@ -4,10 +4,6 @@ declare(strict_types=1);
 
 namespace Honed\Scaffold\Collections;
 
-use Honed\Scaffold\Contracts\Scaffolder;
-use Honed\Scaffold\Support\ScaffoldContext;
-use Honed\Scaffold\Support\Utility\Writer;
-use Illuminate\Console\Command;
 use Illuminate\Support\Collection;
 
 /**
@@ -27,5 +23,4 @@ class WritableCollection extends Collection
             $this->map(fn ($writable) => $writable->write())->all()
         );
     }
-    
 }

@@ -18,7 +18,7 @@ class ScaffoldServiceProvider extends ServiceProvider
     public function register(): void
     {
         $this->mergeConfigFrom(__DIR__.'/../config/scaffold.php', 'scaffold');
-        
+
         // @phpstan-ignore-next-line
         $this->app->bind(ScaffoldContextContract::class, config('scaffold.context', ScaffoldContext::class));
     }

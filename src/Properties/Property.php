@@ -247,6 +247,16 @@ abstract class Property implements PropertyContract, Suggestible
     }
 
     /**
+     * Get the suggestions for the property.
+     *
+     * @return list<string>
+     */
+    public function suggestions(): array
+    {
+        return $this->suggestedNames;
+    }
+
+    /**
      * Prompt the user for whether they want a default value for the property.
      */
     protected function confirms(string $question): bool
@@ -265,15 +275,5 @@ abstract class Property implements PropertyContract, Suggestible
     protected function cast(mixed $value): mixed
     {
         return $value;
-    }
-
-    /**
-     * Get the suggestions for the property.
-     *
-     * @return list<string>
-     */
-    public function suggestions(): array
-    {
-        return $this->suggestedNames;
     }
 }
